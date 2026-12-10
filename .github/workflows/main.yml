@@ -13,11 +13,11 @@ jobs:
       - name: Depoyu Indir
         uses: actions/checkout@v4
 
-      - name: Java 17 Kurulumu
+      - name: Java 21 Kurulumu
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
-          java-version: '17'
+          java-version: '21'
 
       - name: Node.js Kurulumu
         uses: actions/setup-node@v4
